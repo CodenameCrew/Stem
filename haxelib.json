@@ -1,0 +1,14 @@
+{
+	"name": "Stem",
+	"url": "https://github.com/CodenameCrew/stem",
+	"license": "Apache-2",
+	"tags": [],
+	"description": "A Haxe framework to build general purposes application",
+	"version": "0.0.0",
+	"releasenote": "Empty release",
+	"contributors": [
+		"CodenameCrew",
+		"Raltyro"
+	],
+	"classPath": "source"
+}
