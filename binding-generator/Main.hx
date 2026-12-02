@@ -91,9 +91,9 @@ class Main {
 					var typename:Dynamic = type.ptr_to.typename;
 					if (typename.classkey == null) {
 						var t:String = typename.segments[0].name;
-						outputText += '\ntypedef $name = cpp.Pointer<${getHxType(t)}>;';
+						outputText += '\ntypedef $name = cpp.RawPointer<${getHxType(t)}>;';
 					} else if (typename.classkey == "struct") {
-						outputText += '\ntypedef $name = cpp.Pointer<Void>;'; //opaque pointer i guess?
+						outputText += '\ntypedef $name = cpp.RawPointer<Void>;'; //opaque pointer i guess?
 					}
 				} else {
 					var ret:Dynamic = type.ptr_to.return_type;
